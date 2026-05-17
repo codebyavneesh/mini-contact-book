@@ -82,10 +82,10 @@ Simply choose an option from the menu and follow the prompts!
 
 ## 🧑‍💻 Author
 
-**Avneesh Yadav** — [@codebyavneesh](https://github.com/12avneeshyadav)
+**Avneesh Yadav** — [@codebyavneesh](https://github.com/codebyavneesh)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-codebyavneesh-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/codebyavneesh/)
-[![GitHub](https://img.shields.io/badge/GitHub-12avneeshyadav-black?style=flat&logo=github)](https://github.com/12avneeshyadav)
+[![GitHub](https://img.shields.io/badge/GitHub-codebyavneesh-black?style=flat&logo=github)](https://github.com/codebyavneesh)
 
 ---
 
